@@ -43,13 +43,13 @@ public class App {
     private static final boolean AUTO_ACCESS = envBool("AUTO_ACCESS", false);
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", ".tmp");
-    private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "591dec93-052c-4d0d-92d0-26c375bcb8d8");
+    private static final String SUB_PATH = env("SUB_PATH", "town");
+    private static final String UUID = env("UUID", "a91b8970-7b3c-4ec2-95d6-ca9c0ab74e27");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "mc.sam.cn.eu.org");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiNzI0NjgxYjJkYjk5MGQzNTYwOTc1ZWExNzgyY2NmYWYiLCJ0IjoiNjJmODg5NmYtMGRiOC00ODMyLWJhNzAtZDQxN2UzZWQ5ZTFlIiwicyI6IkpydElBNFUzWDFBNmRLTFNYeDVjblFQZzhKb2I3aWxLZTNtRUtYWnhWNW89In0=");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "");
